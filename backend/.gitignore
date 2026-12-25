@@ -1,0 +1,3 @@
+.env
+bookings.jsonl
+__pycache__/
