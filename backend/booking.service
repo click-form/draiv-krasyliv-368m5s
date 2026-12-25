@@ -1,0 +1,14 @@
+[Unit]
+Description=Booking backend
+After=network.target
+
+[Service]
+WorkingDirectory=/opt/booking/backend
+ExecStart=/usr/bin/python3 server.py
+Restart=always
+User=www-data
+NoNewPrivileges=true
+ProtectSystem=full
+
+[Install]
+WantedBy=multi-user.target
